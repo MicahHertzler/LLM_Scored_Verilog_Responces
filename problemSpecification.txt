@@ -1,0 +1,18 @@
+Design an 8-bit synchronous counter.
+
+The top-level module must be named counter and must use this exact interface:
+
+module counter (
+    input  logic       clk,
+    input  logic       reset,
+    input  logic       enable,
+    output logic [7:0] count
+);
+
+Requirements:
+1. Reset is active high and synchronous to the rising edge of clk.
+2. When reset is high, count becomes zero.
+3. Otherwise, when enable is high, count increments by one on each rising edge.
+4. Otherwise, count holds its previous value.
+5. Natural 8-bit overflow behavior is required.
+6. Return synthesizable Verilog or SystemVerilog only.

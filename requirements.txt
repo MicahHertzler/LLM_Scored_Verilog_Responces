@@ -1,0 +1,4 @@
+openai
+prefect>=3
+pydantic>=2
+python-dotenv
