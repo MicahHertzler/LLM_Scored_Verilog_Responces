@@ -1,0 +1,131 @@
+{
+  "generationId": "20260721T021148275885Z",
+  "createdAtUtc": "2026-07-21T02:11:54.055961+00:00",
+  "problemSpecification": "Design an 8-bit synchronous counter.\n\nThe top-level module must be named counter and must use this exact interface:\n\nmodule counter (\n    input  logic       clk,\n    input  logic       reset,\n    input  logic       enable,\n    output logic [7:0] count\n);\n\nRequirements:\n1. Reset is active high and synchronous to the rising edge of clk.\n2. When reset is high, count becomes zero.\n3. Otherwise, when enable is high, count increments by one on each rising edge.\n4. Otherwise, count holds its previous value.\n5. Natural 8-bit overflow behavior is required.\n6. Return synthesizable Verilog or SystemVerilog only.",
+  "candidates": [
+    {
+      "candidateId": null,
+      "generationId": null,
+      "agentName": "agentA",
+      "modelName": "gpt-5.1",
+      "compilePassed": false,
+      "elaborationPassed": false,
+      "simulationPassed": false,
+      "synthesisPassed": false,
+      "simulationMetrics": {},
+      "synthesisMetrics": {},
+      "failurePhase": "generation",
+      "error": "APIConnectionError: Connection error.",
+      "objectiveScore": 0.0,
+      "scoreBreakdown": {
+        "compile": 0.0,
+        "elaboration": 0.0,
+        "simulation": 0.0,
+        "synthesis": 0.0,
+        "timing": 0.0,
+        "total": 0.0
+      }
+    },
+    {
+      "candidateId": null,
+      "generationId": null,
+      "agentName": "agentB",
+      "modelName": "gpt-5.1",
+      "compilePassed": false,
+      "elaborationPassed": false,
+      "simulationPassed": false,
+      "synthesisPassed": false,
+      "simulationMetrics": {},
+      "synthesisMetrics": {},
+      "failurePhase": "generation",
+      "error": "APIConnectionError: Connection error.",
+      "objectiveScore": 0.0,
+      "scoreBreakdown": {
+        "compile": 0.0,
+        "elaboration": 0.0,
+        "simulation": 0.0,
+        "synthesis": 0.0,
+        "timing": 0.0,
+        "total": 0.0
+      }
+    },
+    {
+      "candidateId": null,
+      "generationId": null,
+      "agentName": "agentC",
+      "modelName": "gpt-5.1",
+      "compilePassed": false,
+      "elaborationPassed": false,
+      "simulationPassed": false,
+      "synthesisPassed": false,
+      "simulationMetrics": {},
+      "synthesisMetrics": {},
+      "failurePhase": "generation",
+      "error": "APIConnectionError: Connection error.",
+      "objectiveScore": 0.0,
+      "scoreBreakdown": {
+        "compile": 0.0,
+        "elaboration": 0.0,
+        "simulation": 0.0,
+        "synthesis": 0.0,
+        "timing": 0.0,
+        "total": 0.0
+      }
+    }
+  ],
+  "judgment": {
+    "ranking": [],
+    "assessments": [],
+    "judgeError": "APIConnectionError: Connection error."
+  },
+  "elo": {
+    "ratingsBefore": {
+      "agentA": 1500.0,
+      "agentB": 1500.0,
+      "agentC": 1500.0
+    },
+    "ratingsAfter": {
+      "agentA": 1500.0,
+      "agentB": 1500.0,
+      "agentC": 1500.0
+    },
+    "ratingDeltas": {
+      "agentA": 0.0,
+      "agentB": 0.0,
+      "agentC": 0.0
+    },
+    "pairwiseResults": [
+      {
+        "agentA": "agentA",
+        "agentB": "agentB",
+        "actualA": 0.5,
+        "actualB": 0.5,
+        "expectedA": 0.5,
+        "expectedB": 0.5,
+        "objectiveScoreA": 0.0,
+        "objectiveScoreB": 0.0
+      },
+      {
+        "agentA": "agentA",
+        "agentB": "agentC",
+        "actualA": 0.5,
+        "actualB": 0.5,
+        "expectedA": 0.5,
+        "expectedB": 0.5,
+        "objectiveScoreA": 0.0,
+        "objectiveScoreB": 0.0
+      },
+      {
+        "agentA": "agentB",
+        "agentB": "agentC",
+        "actualA": 0.5,
+        "actualB": 0.5,
+        "expectedA": 0.5,
+        "expectedB": 0.5,
+        "objectiveScoreA": 0.0,
+        "objectiveScoreB": 0.0
+      }
+    ],
+    "kFactor": 32.0
+  }
+}
